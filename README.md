@@ -18,15 +18,15 @@ This handbook bridges that gap. It explains **how AI and AI Agents actually work
 
 This repository is organized as a step-by-step learning path:
 
-1. **[01 - What Are AI and Large Language Models?](docs/01-what-is-ai-and-llm.md)** *(Coming next)*  
+1. **[01 - What Are AI and Large Language Models?](docs/01-what-is-ai-and-llm.md)**  
    Core concepts explained simply: how models predict text, why they sometimes sound confident while being wrong, and what context windows mean.
-2. **[02 - Prompts vs. Workflows vs. AI Agents](docs/02-prompts-workflows-vs-agents.md)** *(Planned)*  
+2. **[02 - Prompts vs. Workflows vs. AI Agents](docs/02-prompts-workflows-vs-agents.md)**  
    The real difference between asking a chatbot a question, following a fixed multi-step workflow, and using an autonomous agent.
-3. **[03 - How AI Agents Work Under the Hood](docs/03-how-ai-agents-work.md)** *(Planned)*  
+3. **[03 - How AI Agents Work Under the Hood](docs/03-how-ai-agents-work.md)**  
    Goal setting, planning, tool use, memory, and human-in-the-loop safety checks—explained with everyday analogies.
-4. **[04 - Practical No-Code Use Cases & Verification Checklist](docs/04-practical-use-cases-no-code.md)** *(Planned)*  
+4. **[04 - Practical No-Code Use Cases & Verification Checklist](docs/04-practical-use-cases-no-code.md)**  
    Beginner-friendly scenarios for research and learning, plus a checklist to verify AI outputs and avoid common pitfalls.
-
+   
 ## Project Principles
 
 - **Clarity over jargon:** Every technical term is explained in everyday language.
